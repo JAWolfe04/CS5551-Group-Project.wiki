@@ -1,9 +1,9 @@
 # Detail Design of Features
-## Structure Design
+## Wireframe
 ![Structure Diagram](https://github.com/JAWolfe04/CS5551-Group-Project/blob/master/Documentation/Interface%20Actions.png)
 
 ## Site Map
-![State Diagram](https://github.com/JAWolfe04/CS5551-Group-Project/blob/master/Documentation/LucidCharts/CS5551%20Project%20State%20Diagram.png)
+![Site Map](https://github.com/JAWolfe04/CS5551-Group-Project/blob/master/Documentation/LucidCharts/CS5551%20Project%20State%20Diagram.png)
 
 ## Class Diagram
 There are no class diagrams at this point in time as we are uncertain about the technologies and are unable to reliably estimate a class diagram.
