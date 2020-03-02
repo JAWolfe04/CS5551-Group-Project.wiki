@@ -160,7 +160,151 @@ _Down below some of possible user stories:_
 </table> 
 
 # Implementation
+We will be using the following technologies:
+* MySQL
+* ExpressJS
+* Angular 8
+* NodeJS
+* Ionic
+
+
 # Existing Design/Services/REST API
+We are using Amplify and AWS Cognito to handle login services. We plan to use Nutritionix API for food querying and Clarifai for food recognition.
+
+
 # Deployment
+
 # Project Management
+Our project is being managed using [github projects](https://github.com/JAWolfe04/CS5551-Group-Project/projects/1).
+
+## Work completed (in hours)
+<table>
+<thead>
+  <tr>
+    <th>Task</th> <th>Abbas</th> <th>Bill</th> <th>Claude</th> <th>Jonathan</th> <th>Total</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>Set Up Environment</td>
+    <td>1</td> <td>1</td> <td>1</td> <td>2</td> <td>5</td>
+  </tr>
+  <tr>
+    <td>Pick APIs</td>
+    <td>2</td> <td>2</td> <td>2</td> <td>2</td> <td>8</td>
+  </tr>
+  <tr>
+    <td>Design App</td>
+    <td>4</td> <td>4</td> <td>4</td> <td>4</td> <td>16</td>
+  </tr>
+  <tr>
+    <td>Design database/tables</td>
+    <td>1</td> <td></td> <td>2</td> <td></td> <td>3</td>
+  </tr>
+  <tr>
+    <td>Create User Stories</td>
+    <td>2</td> <td></td> <td></td> <td></td> <td>2</td>
+  </tr>
+  <tr>
+    <td>Create database/tables</td>
+    <td></td> <td></td> <td>4</td> <td></td> <td>4</td>
+  </tr>
+  <tr>
+    <td>Setup AWS Authentication</td>
+    <td>2</td> <td>2</td> <td>2</td> <td>30</td> <td>36</td>
+  </tr>
+  <tr>
+    <td>Setup AWS Database</td>
+    <td></td> <td>1</td> <td></td> <td></td> <td>1</td>
+  </tr>
+  <tr>
+    <td>Setup App Server</td>
+    <td></td> <td></td> <td></td> <td>3</td> <td>3</td>
+  </tr>
+  <tr>
+    <td>Create basic exercise page</td>
+    <td>1</td> <td></td> <td></td> <td></td> <td>1</td>
+  </tr>
+  <tr>
+    <td>Create basic food page</td>
+    <td>1</td> <td></td> <td></td> <td></td> <td>1</td>
+  </tr>
+  <tr>
+    <td>Create basic add exercise routines page</td>
+    <td>1</td> <td></td> <td></td> <td></td> <td>1</td>
+  </tr>
+  <tr>
+    <td>Create Add Exercise page</td>
+    <td>1</td> <td></td> <td></td> <td></td> <td>1</td>
+  </tr>
+  <tr>
+    <td>Create Add Food page</td>
+    <td>1</td> <td></td> <td></td> <td></td> <td>1</td>
+  </tr>
+  <tr>
+    <td>Create wireframes</td>
+    <td>4</td> <td></td> <td></td> <td></td> <td>4</td>
+  </tr>
+  <tr>
+    <td>Create Site Map</td>
+    <td>3</td> <td></td> <td></td> <td></td> <td>3</td>
+  </tr>
+  <tr>
+    <td>Create User Profile page</td>
+    <td></td> <td></td> <td></td> <td>1</td> <td>1</td>
+  </tr>
+  <tr>
+    <td>Create unit testing</td>
+    <td></td> <td>3</td> <td></td> <td>1</td> <td>4</td>
+  </tr>
+  <tr>
+    <td>Create Iteration 1 Report</td>
+    <td>3</td> <td>3</td> <td>3</td> <td>6</td> <td>15</td>
+  </tr>
+</tbody>
+<tfoot>
+  <tr>
+    <td>Total</td>
+    <td>27</td> <td>16</td> <td>18</td> <td>49</td> <td>110</td>
+  </tr>
+</tfoot>
+<table>
+
+## Work to be completed
+<table>
+  <tr>
+    <th>Task</th>
+    <th>Estimated Hours</th>
+    <th>Responsibility</th>
+  </tr>
+  <tr>
+    <td>Add net calories per day on Home page</td>
+    <td>3</td> <td>Abbas/Jonathan/Bill</td>
+  </tr>
+  <tr>
+    <td>Add ability to add consumed food</td>
+    <td>2</td> <td>Abbas/Jonathan/Bill</td>
+  </tr>
+  <tr>
+    <td>Add ability to remove consumed food</td>
+    <td>2</td> <td>Abbas/Jonathan/Bill</td>
+  </tr>
+  <tr>
+    <td>Add ability to add exercise</td>
+    <td>2</td> <td>Abbas/Jonathan/Bill</td>
+  </tr>
+  <tr>
+    <td>Add ability to remove exercise</td>
+    <td>2</td> <td>Abbas/Jonathan/Bill</td>
+  </tr>
+<table>
+
+## Issues/Concerns
+* Unable to complete the project as proposed in the project plan. 
+* Amplify framework is difficult to use in a team setting.
+* Food recognition will be inaccurate in identifying foods.
+* AWS services and APIs may cost money to implement the project.
+* May not find all APIs to implement desired functionality.
+
 # Bibliography
+No references used at this point in time
