@@ -25,7 +25,7 @@ _Down below some of possible user stories:_
 **Note:** since the target contains all ages in both genders you can shuffle user, goal, and reason to generate more stories.
 
 # Testing
-## Unit Testing
+## Test Cases
 <table>
   <tr>
     <th>Test Case ID</th>
@@ -67,7 +67,7 @@ _Down below some of possible user stories:_
   </tr>
   <tr>
     <td>TR08</td>
-    <td>Register date of birth with currect date</td>
+    <td>Register date of birth with current date</td>
     <td>Message should appear warning of invalid date of birth</td>
   </tr>
   <tr>
