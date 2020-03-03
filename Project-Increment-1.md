@@ -173,6 +173,18 @@ We are using Amplify and AWS Cognito to handle login services. We plan to use Nu
 
 
 # Deployment
+### Login Page(Left)/Registration Page(Right)
+![Login Page](https://github.com/JAWolfe04/CS5551-Group-Project/blob/master/Documentation/Increment%201%20(screenshots)/login_page.png)
+![Registration Page](https://github.com/JAWolfe04/CS5551-Group-Project/blob/master/Documentation/Increment%201%20(screenshots)/reg_page.png)
+### Home Page(Left)/Food Page(Right)
+![Home Page](https://github.com/JAWolfe04/CS5551-Group-Project/blob/master/Documentation/Increment%201%20(screenshots)/HOME_page.png)
+![Food Page](https://github.com/JAWolfe04/CS5551-Group-Project/blob/master/Documentation/Increment%201%20(screenshots)/food_page.png)
+### Add Food Page(Left)/Exercise Page(Right)
+![Add Food Page](https://github.com/JAWolfe04/CS5551-Group-Project/blob/master/Documentation/Increment%201%20(screenshots)/addfood_page.png)
+![Exercise Page](https://github.com/JAWolfe04/CS5551-Group-Project/blob/master/Documentation/Increment%201%20(screenshots)/exercise_page.png)
+### Add Exercise Page(Left)/Forgot Password Page(Right)
+![Add Exercise Page](https://github.com/JAWolfe04/CS5551-Group-Project/blob/master/Documentation/Increment%201%20(screenshots)/addExercise_page.png)
+![Forgot Password Page](https://github.com/JAWolfe04/CS5551-Group-Project/blob/master/Documentation/Increment%201%20(screenshots)/forgotpassword_page.png)
 
 # Project Management
 Our project is being managed using [github projects](https://github.com/JAWolfe04/CS5551-Group-Project/projects/1).
