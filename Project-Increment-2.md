@@ -298,6 +298,24 @@ We will be using the following technologies:
 We are using Amplify and AWS Cognito to handle login services, Nutritionix API for food querying and exercise calculations and we plan to use Clarifai for food recognition.
 
 # Deployment
+#### Food Page(displays food based on date)(Left)/Add Food(now can search by name only)(Right)
+![Food Page](https://github.com/JAWolfe04/CS5551-Group-Project/blob/master/Documentation/Increment%202%20(screenshots)/2.png)
+![Add Food](https://github.com/JAWolfe04/CS5551-Group-Project/blob/master/Documentation/Increment%202%20(screenshots)/3.png)
+#### Searching for food with 2 options (add/lookup)(Left)/Food Info (shows food info/add food)(Right)
+![Search foods](https://github.com/JAWolfe04/CS5551-Group-Project/blob/master/Documentation/Increment%202%20(screenshots)/4.png)
+![Food Info](https://github.com/JAWolfe04/CS5551-Group-Project/blob/master/Documentation/Increment%202%20(screenshots)/5.png)
+#### Food page (with my eaten food)(Left)/Display eaten food by date (food history)(Right)
+![Food Page with eaten foods](https://github.com/JAWolfe04/CS5551-Group-Project/blob/master/Documentation/Increment%202%20(screenshots)/6.png)
+![Food Page with History](https://github.com/JAWolfe04/CS5551-Group-Project/blob/master/Documentation/Increment%202%20(screenshots)/7.png)
+#### Home Page (Fix divider)(Left)/Exercise Page (now can add exercise)(Right)
+![Home Page](https://github.com/JAWolfe04/CS5551-Group-Project/blob/master/Documentation/Increment%202%20(screenshots)/13.png)
+![Exercise Page](https://github.com/JAWolfe04/CS5551-Group-Project/blob/master/Documentation/Increment%202%20(screenshots)/8.png)
+#### Exercise Page(search for an exercise)(Left)/Add exercise or create one(Right)
+![Exercise search](https://github.com/JAWolfe04/CS5551-Group-Project/blob/master/Documentation/Increment%202%20(screenshots)/9.png)
+![Create exercise](https://github.com/JAWolfe04/CS5551-Group-Project/blob/master/Documentation/Increment%202%20(screenshots)/10.png)
+#### Exercise Page (after creating new exercise)(Left)/ Exercise Page (deleting an exercise action) (Right)
+![After create exercise](https://github.com/JAWolfe04/CS5551-Group-Project/blob/master/Documentation/Increment%202%20(screenshots)/11.png)
+![Delete Exercise](https://github.com/JAWolfe04/CS5551-Group-Project/blob/master/Documentation/Increment%202%20(screenshots)/12.png)
 
 # Project Management
 Our project is being managed using [github projects](https://github.com/JAWolfe04/CS5551-Group-Project/projects/1) and
