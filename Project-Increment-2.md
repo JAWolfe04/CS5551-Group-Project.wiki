@@ -573,7 +573,7 @@ Our project is being managed using [github projects](https://github.com/JAWolfe0
   </tr>
   <tr>
     <td>Create Sprint 2 Report</td>
-    <td>2</td><td>2</td><td></td><td></td>2<td>6</td>
+    <td>2</td><td>2</td><td></td><td>2</td><td>6</td>
   </tr>
   <tr>
     <td>Designing home page</td>
