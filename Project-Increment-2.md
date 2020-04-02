@@ -384,214 +384,214 @@ Our project is being managed using [github projects](https://github.com/JAWolfe0
 </thead>
 <tbody>
   <tr>
-    <td></td>
-    <td></td><td></td><td></td><td></td><td></td>
+    <td>Create Add Food Button in My Food page</td>
+    <td></td><td></td><td></td><td>0.5</td><td>0.5</td>
   </tr>
   <tr>
-    <td></td>
-    <td></td><td></td><td></td><td></td><td></td>
+    <td>Create and add navigation to Search for Food page</td>
+    <td></td><td></td><td></td><td>0.25</td><td>0.25</td>
   </tr>
   <tr>
-    <td></td>
-    <td></td><td></td><td></td><td></td><td></td>
+    <td>Create a return button for Search for Food page</td>
+    <td></td><td></td><td></td><td>0.25</td><td>0.25</td>
   </tr>
   <tr>
-    <td></td>
-    <td></td><td></td><td></td><td></td><td></td>
+    <td>Add search bar and button</td>
+    <td></td><td></td><td></td><td>1</td><td>1</td>
   </tr>
   <tr>
-    <td></td>
-    <td></td><td></td><td></td><td></td><td></td>
+    <td>Pull Food info from Food AP</td>
+    <td></td><td></td><td></td><td>1.5</td><td>1.5</td>
   </tr>
   <tr>
-    <td></td>
-    <td></td><td></td><td></td><td></td><td></td>
+    <td>Create List results of search</td>
+    <td></td><td></td><td></td><td>2.5</td><td>2.5</td>
   </tr>
   <tr>
-    <td></td>
-    <td></td><td></td><td></td><td></td><td></td>
+    <td>Create and add navigation to Food Info page</td>
+    <td></td><td></td><td></td><td>0.25</td><td>0.25</td>
   </tr>
   <tr>
-    <td></td>
-    <td></td><td></td><td></td><td></td><td></td>
+    <td>Create a return button for Food Info Page</td>
+    <td></td><td></td><td></td><td>0.25</td><td>0.25</td>
   </tr>
   <tr>
-    <td></td>
-    <td></td><td></td><td></td><td></td><td></td>
+    <td>Populate display with food item info</td>
+    <td></td><td></td><td></td><td>1</td><td>1</td>
   </tr>
   <tr>
-    <td></td>
-    <td></td><td></td><td></td><td></td><td></td>
+    <td>Create confirmation button</td>
+    <td></td><td></td><td></td><td>0.25</td><td>0.25</td>
   </tr>
   <tr>
-    <td></td>
-    <td></td><td></td><td></td><td></td><td></td>
+    <td>Create handler to send food to database</td>
+    <td></td><td></td><td></td><td>1</td><td>1</td>
   </tr>
   <tr>
-    <td></td>
-    <td></td><td></td><td></td><td></td><td></td>
+    <td>Add food item to list in My Food page</td>
+    <td></td><td></td><td></td><td>0.75</td><td>0.75</td>
   </tr>
   <tr>
-    <td></td>
-    <td></td><td></td><td></td><td></td><td></td>
+    <td>Create My Food Page</td>
+    <td></td><td></td><td></td><td>1</td><td>1</td>
   </tr>
   <tr>
-    <td></td>
-    <td></td><td></td><td></td><td></td><td></td>
+    <td>Pull food items from the database</td>
+    <td></td><td></td><td></td><td>3</td><td>3</td>
   </tr>
   <tr>
-    <td></td>
-    <td></td><td></td><td></td><td></td><td></td>
+    <td>Create list to display food items</td>
+    <td></td><td></td><td></td><td>4</td><td>4</td>
   </tr>
   <tr>
-    <td></td>
-    <td></td><td></td><td></td><td></td><td></td>
+    <td>Create database food table</td>
+    <td></td><td></td><td></td><td>1</td><td>1</td>
   </tr>
   <tr>
-    <td></td>
-    <td></td><td></td><td></td><td></td><td></td>
+    <td>Create datetime picker</td>
+    <td></td><td></td><td></td><td>1</td><td>1</td>
   </tr>
   <tr>
-    <td></td>
-    <td></td><td></td><td></td><td></td><td></td>
+    <td>Handle requests with a specific time</td>
+    <td></td><td></td><td></td><td>1</td><td>1</td>
   </tr>
   <tr>
-    <td></td>
-    <td></td><td></td><td></td><td></td><td></td>
+    <td>Create remove button in the food list in the My Food Page</td>
+    <td></td><td></td><td></td><td>0.1</td><td>0.1</td>
   </tr>
   <tr>
-    <td></td>
-    <td></td><td></td><td></td><td></td><td></td>
+    <td>Create remove food confirmation popup</td>
+    <td></td><td></td><td></td><td>1.5</td><td>1.5</td>
   </tr>
   <tr>
-    <td></td>
-    <td></td><td></td><td></td><td></td><td></td>
+    <td>Remove food item from database</td>
+    <td></td><td></td><td></td><td>1</td><td>1</td>
   </tr>
   <tr>
-    <td></td>
-    <td></td><td></td><td></td><td></td><td></td>
+    <td>Remove food item from list</td>
+    <td></td><td></td><td></td><td>0.25</td><td>0.25</td>
   </tr>
   <tr>
-    <td></td>
-    <td></td><td></td><td></td><td></td><td></td>
+    <td>Create My Exercise Page</td>
+    <td></td><td></td><td></td><td>0.25</td><td>0.25</td>
   </tr>
   <tr>
-    <td></td>
-    <td></td><td></td><td></td><td></td><td></td>
+    <td>Create list to display exercise</td>
+    <td></td><td></td><td></td><td>0.5</td><td>0.5</td>
   </tr>
   <tr>
-    <td></td>
-    <td></td><td></td><td></td><td></td><td></td>
+    <td>Pull exercise data from database</td>
+    <td></td><td></td><td></td><td>1</td><td>1</td>
   </tr>
   <tr>
-    <td></td>
-    <td></td><td></td><td></td><td></td><td></td>
+    <td>Create exercise SQL Table</td>
+    <td></td><td></td><td></td><td>1</td><td>1</td>
   </tr>
   <tr>
-    <td></td>
-    <td></td><td></td><td></td><td></td><td></td>
+    <td>Create add exercise button in My Routine page</td>
+    <td></td><td></td><td></td><td>0.1</td><td>0.1</td>
   </tr>
   <tr>
-    <td></td>
-    <td></td><td></td><td></td><td></td><td></td>
+    <td>Create and add navigation to Add New Exercise Page</td>
+    <td></td><td></td><td></td><td>0.1</td><td>0.1</td>
   </tr>
   <tr>
-    <td></td>
-    <td></td><td></td><td></td><td></td><td></td>
+    <td>Create return button to Add New Exercise Page</td>
+    <td></td><td></td><td></td><td>0.1</td><td>0.1</td>
   </tr>
   <tr>
-    <td></td>
-    <td></td><td></td><td></td><td></td><td></td>
+    <td>Create method to send exercise data to the database</td>
+    <td></td><td></td><td></td><td>0.1</td><td>0.1</td>
   </tr>
   <tr>
-    <td></td>
-    <td></td><td></td><td></td><td></td><td></td>
+    <td>Create Add exercise form</td>
+    <td></td><td></td><td></td><td>0.1</td><td>0.1</td>
   </tr>
   <tr>
-    <td></td>
-    <td></td><td></td><td></td><td></td><td></td>
+    <td>Add new exercise to routine list in the My Routine page</td>
+    <td></td><td></td><td></td><td>0.1</td><td>0.1</td>
   </tr>
   <tr>
-    <td></td>
-    <td></td><td></td><td></td><td></td><td></td>
+    <td>Create Add Routine Button to My Exercise page</td>
+    <td></td><td></td><td></td><td>0.1</td><td>0.1</td>
   </tr>
   <tr>
-    <td></td>
-    <td></td><td></td><td></td><td></td><td></td>
+    <td>Create and add navigation to My Routine Page</td>
+    <td></td><td></td><td></td><td>0.1</td><td>0.1</td>
   </tr>
   <tr>
-    <td></td>
-    <td></td><td></td><td></td><td></td><td></td>
+    <td>Create return button for My Routine page</td>
+    <td></td><td></td><td></td><td>0.1</td><td>0.1</td>
   </tr>
   <tr>
-    <td></td>
-    <td></td><td></td><td></td><td></td><td></td>
+    <td>Create search bar to query API for exercise info</td>
+    <td></td><td></td><td></td><td>0.1</td><td>0.1</td>
   </tr>
   <tr>
-    <td></td>
-    <td></td><td></td><td></td><td></td><td></td>
+    <td>Query API</td>
+    <td></td><td></td><td></td><td>0.25</td><td>0.25</td>
   </tr>
   <tr>
-    <td></td>
-    <td></td><td></td><td></td><td></td><td></td>
+    <td>Create method to get user attributes for personal query</td>
+    <td></td><td></td><td></td><td>1.5</td><td>1.5</td>
   </tr>
   <tr>
-    <td></td>
-    <td></td><td></td><td></td><td></td><td></td>
+    <td>Create display exercise info with add button</td>
+    <td></td><td></td><td></td><td>1</td><td>1</td>
   </tr>
   <tr>
-    <td></td>
-    <td></td><td></td><td></td><td></td><td></td>
+    <td>Add exercise to My Exercise list</td>
+    <td></td><td></td><td></td><td>0.25</td><td>0.25</td>
   </tr>
   <tr>
-    <td></td>
-    <td></td><td></td><td></td><td></td><td></td>
+    <td>Create remove button</td>
+    <td></td><td></td><td></td><td>0.1</td><td>0.1</td>
   </tr>
   <tr>
-    <td></td>
-    <td></td><td></td><td></td><td></td><td></td>
+    <td>Create removal modal</td>
+    <td></td><td></td><td></td><td>0.1</td><td>0.1</td>
   </tr>
   <tr>
-    <td></td>
-    <td></td><td></td><td></td><td></td><td></td>
+    <td>Create a methods to remove exercise</td>
+    <td></td><td></td><td></td><td>0.1</td><td>0.1</td>
   </tr>
   <tr>
-    <td></td>
-    <td></td><td></td><td></td><td></td><td></td>
+    <td>Create User Stories</td>
+    <td></td><td></td><td></td><td>2</td><td>2</td>
   </tr>
   <tr>
-    <td></td>
-    <td></td><td></td><td></td><td></td><td></td>
+    <td>Update Project Backlog</td>
+    <td></td><td></td><td></td><td>1</td><td>1</td>
   </tr>
   <tr>
-    <td></td>
-    <td></td><td></td><td></td><td></td><td></td>
+    <td>Create Sprint 2 Backlog</td>
+    <td></td><td></td><td></td><td>4</td><td>4</td>
   </tr>
   <tr>
-    <td></td>
-    <td></td><td></td><td></td><td></td><td></td>
+    <td>Food Pages Bug Fixes</td>
+    <td></td><td></td><td></td><td>3</td><td>3</td>
   </tr>
   <tr>
-    <td></td>
-    <td></td><td></td><td></td><td></td><td></td>
+    <td>Create Sprint 2 Report</td>
+    <td>2</td><td>2</td><td></td><td></td>2<td>6</td>
   </tr>
   <tr>
-    <td></td>
-    <td></td><td></td><td></td><td></td><td></td>
+    <td>Designing home page</td>
+    <td>2</td><td></td><td></td><td></td><td>2</td>
   </tr>
   <tr>
-    <td></td>
-    <td></td><td></td><td></td><td></td><td></td>
+    <td>Pull stores from google maps API</td>
+    <td>10</td><td></td><td></td><td></td><td>10</td>
   </tr>
   <tr>
-    <td></td>
-    <td></td><td></td><td></td><td></td><td></td>
+    <td>Pick & design images</td>
+    <td>0.3</td><td></td><td></td><td></td><td>0.3</td>
   </tr>
 </tbody>
 <tfoot>
   <tr>
     <td>Total</td>
-    <td>0</td> <td>0</td> <td>0</td> <td>0</td> <td>0</td>
+    <td>14.3</td> <td>2</td> <td>0</td> <td>42.4</td> <td>58.7</td>
   </tr>
 </tfoot>
 <table>
@@ -621,11 +621,11 @@ Our project is being managed using [github projects](https://github.com/JAWolfe0
 <table>
 
 ## Issues/Concerns
-Unable to complete the project as proposed in the project plan. 
-Amplify framework is difficult to use in a team setting.
-Food recognition will be inaccurate in identifying foods.
-AWS services and APIs may cost money to implement the project.
-May not find all APIs to implement desired functionality.
+Unable to complete the project as proposed in the project plan.  
+Amplify framework is difficult to use in a team setting.  
+Food recognition will be inaccurate in identifying foods.  
+AWS services and APIs may cost money to implement the project.  
+May not find all APIs to implement desired functionality.  
 
 
 # Bibliography
