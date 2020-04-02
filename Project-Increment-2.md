@@ -276,6 +276,36 @@
     <th>Scenario</th>
     <th>Expected Results</th>
   </tr>
+  <tr>
+    <td>TF01</td>
+    <td>Empty field in the search food box</td>
+    <td>Warn of improper input</td>
+  </tr>
+  <tr>
+    <td>TF02</td>
+    <td>Spaces only in  the search food box</td>
+    <td>Warn of improper input</td>
+  </tr>
+  <tr>
+    <td>TF03</td>
+    <td>Food not found</td>
+    <td>Warn of food not found</td>
+  </tr>
+  <tr>
+    <td>TE01</td>
+    <td>Empty field in the search exercise box</td>
+    <td>Warn of improper input</td>
+  </tr>
+  <tr>
+    <td>TE02</td>
+    <td>Spaces only in the search exercise box</td>
+    <td>Warn of improper input</td>
+  </tr>
+  <tr>
+    <td>TE03</td>
+    <td>Exercise not found</td>
+    <td>Warn of improper input</td>
+  </tr>
 </table>
 
 ## Performance Testing
@@ -283,6 +313,30 @@
   <tr>
     <th>Performance case ID</th>
     <td>Scenario</td>
+  </tr>
+  <tr>
+    <td>PF01</td>
+    <td>Loading My Food page response time with 1 user is less than 1 second</td>
+  </tr>
+  <tr>
+    <td>PF02</td>
+    <td>Searching Food response time with 1 user is less than 1 second</td>
+  </tr>
+  <tr>
+    <td>PF03</td>
+    <td>Adding Food response time with 1 user is less than 1 second</td>
+  </tr>
+  <tr>
+    <td>PE01</td>
+    <td>Loading My Exercise page response time with 1 user is less than 1 second</td>
+  </tr>
+  <tr>
+    <td>PE02</td>
+    <td>Searching Exercise response time with 1 user is less than 1 second</td>
+  </tr>
+  <tr>
+    <td>PE03</td>
+    <td>Adding Exercise response time with 1 user is less than 1 second</td>
   </tr>
 </table>
 
