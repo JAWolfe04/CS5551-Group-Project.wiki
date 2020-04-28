@@ -360,19 +360,76 @@ Our project is being managed using [github projects](https://github.com/JAWolfe0
 ## Work completed (in hours)
 <table>
 <thead>
-  <tr>
-    <th>Task</th> <th>Abbas</th> <th>Bill</th> <th>Claude</th> <th>Jonathan</th> <th>Total</th>
-  </tr>
+<tr>
+<th>Task</th>
+<th>Abbas</th>
+<th>Bill</th>
+<th>Claude</th>
+<th>Jonathan</th>
+<th>Total</th>
+</tr>
 </thead>
 <tbody>
+<tr>
+<td>UI Designing</td>
+<td>&nbsp;30</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>30</td>
+</tr>
+<tr>
+<td>&nbsp;Google Maps API</td>
+<td>&nbsp;14</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;14</td>
+</tr>
+<tr>
+<td>&nbsp;Pie-chart Graph Summary</td>
+<td>&nbsp;9</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;9</td>
+</tr>
+<tr>
+<td>&nbsp;Create Profile Page</td>
+<td>&nbsp;2</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;2</td>
+</tr>
+<tr>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
 </tbody>
 <tfoot>
-  <tr>
-    <td>Total</td>
-    <td></td> <td></td> <td></td> <td></td> <td></td>
-  </tr>
+<tr>
+<td>Total</td>
+<td>55</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>55</td>
+</tr>
 </tfoot>
-<table>
+</table>
 
 ## Work to be completed
 <table>
