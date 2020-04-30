@@ -411,12 +411,12 @@ Our project is being managed using [github projects](https://github.com/JAWolfe0
 <td>1</td>
 </tr>
 <tr>
+<td>Linked Home Page to Nutrition Data</td>
 <td></td>
 <td></td>
 <td></td>
-<td></td>
-<td></td>
-<td></td>
+<td>1</td>
+<td>1</td>
 </tr>
 </tbody>
 <tfoot>
@@ -425,8 +425,8 @@ Our project is being managed using [github projects](https://github.com/JAWolfe0
 <td>55</td>
 <td></td>
 <td></td>
-<td>1</td>
-<td>56</td>
+<td>2</td>
+<td>57</td>
 </tr>
 </tfoot>
 </table>
