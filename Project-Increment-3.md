@@ -460,11 +460,11 @@ Our project is being managed using [github projects](https://github.com/JAWolfe0
 </tr>
 <tr>
 <td>Created Increment 3 Report</td>
-<td></td>
-<td></td>
-<td></td>
-<td>1</td>
-<td>1</td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+<td>8</td>
 </tr>
 <tr>
 <td>Linked Home Page to Nutrition Data</td>
