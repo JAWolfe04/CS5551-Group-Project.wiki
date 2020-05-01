@@ -490,8 +490,8 @@ Our project is being managed using [github projects](https://github.com/JAWolfe0
 <td>57</td>
 <td>12</td>
 <td>2</td>
-<td>4</td>
-<td>75</td>
+<td>3</td>
+<td>74</td>
 </tr>
 </tfoot>
 </table>
