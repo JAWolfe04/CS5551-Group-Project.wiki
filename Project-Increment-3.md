@@ -352,6 +352,9 @@ We will be using the following technologies:
 We are using Amplify and AWS Cognito to handle login services, Nutritionix API for food querying and exercise calculations and we plan to use Clarifai for food recognition.
 
 # Deployment
+Here is list of changes ( These are only changes are made for Iteration 2)
+Login Page (UI changed)         Register Page (UI changed) 
+
 
 # Project Management
 Our project is being managed using [github projects](https://github.com/JAWolfe04/CS5551-Group-Project/projects/1) and
