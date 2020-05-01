@@ -354,10 +354,10 @@ We are using Amplify and AWS Cognito to handle login services, Nutritionix API f
 # Deployment
 Here is list of changes ( These are only changes are made for Iteration 3)
 Login Page (UI changed)
-https://github.com/JAWolfe04/CS5551-Group-Project/blob/master/Documentation/login.jpg
+![Login Page](https://github.com/JAWolfe04/CS5551-Group-Project/blob/master/Documentation/login.jpg)
 
 Register Page (UI changed)
-https://github.com/JAWolfe04/CS5551-Group-Project/blob/master/Documentation/register.jpg 
+![Register Page](https://github.com/JAWolfe04/CS5551-Group-Project/blob/master/Documentation/register.jpg)
 
 
 # Project Management
