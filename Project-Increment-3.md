@@ -359,6 +359,55 @@ We are using Amplify and AWS Cognito to handle login services, Nutritionix API f
 ### Register Page (UI changed)
 ![Register Page](https://github.com/JAWolfe04/CS5551-Group-Project/blob/master/Documentation/register.jpg)
 
+### Profile Page (to edit & save user info)
+![Profile Page](https://github.com/JAWolfe04/CS5551-Group-Project/blob/master/Documentation/profile.jpg)
+
+### Reset password Page (to edit & save user info)
+![Reset Password](https://github.com/JAWolfe04/CS5551-Group-Project/blob/master/Documentation/forgotpw.jpg)
+
+### Home Page (Fix divider)    
+![Home Page](https://github.com/JAWolfe04/CS5551-Group-Project/blob/master/Documentation/home.jpg)
+
+### Home Page (add more sections
+![Home Page](https://github.com/JAWolfe04/CS5551-Group-Project/blob/master/Documentation/home2.jpg)
+
+### Exercise Page (if no exercise added)
+![Exercise](https://github.com/JAWolfe04/CS5551-Group-Project/blob/master/Documentation/exercise1.jpg) 
+
+### Exercise Page (if exercise added) 
+![Exercise](https://github.com/JAWolfe04/CS5551-Group-Project/blob/master/Documentation/exercise2.jpg)
+
+### Exercise Page (creating new exercise)
+![Exercise](https://github.com/JAWolfe04/CS5551-Group-Project/blob/master/Documentation/exercise3.jpg)
+
+### Exercise Page (deleting an exercise action) 
+![Exercise](https://github.com/JAWolfe04/CS5551-Group-Project/blob/master/Documentation/exercise4.jpg)
+
+### Exercise Page (search for an exercise)
+![Exercise](https://github.com/JAWolfe04/CS5551-Group-Project/blob/master/Documentation/exercise5.jpg)
+
+### Exercise Page (displays exercise based on date)
+![Exercise](https://github.com/JAWolfe04/CS5551-Group-Project/blob/master/Documentation/exercise6.jpg)
+
+### Food Page (if no food added) 
+![Food](https://github.com/JAWolfe04/CS5551-Group-Project/blob/master/Documentation/food1.JPG)
+
+### Food Page (if food added)
+![Food](https://github.com/JAWolfe04/CS5551-Group-Project/blob/master/Documentation/food2.JPG)
+
+### Food Page (search for food)
+![Food](https://github.com/JAWolfe04/CS5551-Group-Project/blob/master/Documentation/food3.JPG)
+
+### Food Page (deleting food action)
+![Food](https://github.com/JAWolfe04/CS5551-Group-Project/blob/master/Documentation/food4.JPG) 
+
+### Food Page(displays food based on date) 
+![Food](https://github.com/JAWolfe04/CS5551-Group-Project/blob/master/Documentation/food5.JPG)
+
+### Add Food(displays food info to add) 
+![Food](https://github.com/JAWolfe04/CS5551-Group-Project/blob/master/Documentation/food6.JPG)
+
+
 
 # Project Management
 Our project is being managed using [github projects](https://github.com/JAWolfe04/CS5551-Group-Project/projects/1) and
