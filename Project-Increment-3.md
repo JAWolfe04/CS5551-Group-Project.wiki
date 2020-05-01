@@ -418,12 +418,21 @@ Our project is being managed using [github projects](https://github.com/JAWolfe0
 <td>1</td>
 <td>1</td>
 </tr>
+<tr>
+<td>Barcode Reader</td>
+<td></td>
+<td>10</td>
+<td></td>
+<td></td>
+<td>10</td>
+</tr>
+
 </tbody>
 <tfoot>
 <tr>
 <td>Total</td>
 <td>55</td>
-<td></td>
+<td>10</td>
 <td></td>
 <td>2</td>
 <td>57</td>
