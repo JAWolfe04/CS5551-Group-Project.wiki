@@ -435,7 +435,7 @@ Our project is being managed using [github projects](https://github.com/JAWolfe0
 <td>10</td>
 <td></td>
 <td>2</td>
-<td>57</td>
+<td>67</td>
 </tr>
 </tfoot>
 </table>
