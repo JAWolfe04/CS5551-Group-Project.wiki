@@ -487,11 +487,11 @@ Our project is being managed using [github projects](https://github.com/JAWolfe0
 <tfoot>
 <tr>
 <td>Total</td>
-<td>55</td>
-<td>10</td>
-<td></td>
+<td>57</td>
+<td>12</td>
 <td>2</td>
-<td>67</td>
+<td>4</td>
+<td>75</td>
 </tr>
 </tfoot>
 </table>
