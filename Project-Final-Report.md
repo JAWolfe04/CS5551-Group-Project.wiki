@@ -55,9 +55,39 @@ here is a list of used tech and platforms;
 ![Site Map](https://github.com/JAWolfe04/CS5551-Group-Project/blob/master/Documentation/LucidCharts/CS5551%20Project%20State%20Diagram.png)
 
 ## Class Diagram
-[Class Diagram](https://github.com/JAWolfe04/CS5551-Group-Project/blob/master/Documentation/classDiagram.pdf)
+![Class Diagram](https://github.com/JAWolfe04/CS5551-Group-Project/blob/master/Documentation/classDiagram.pdf)
 
-## User Stories & Use Case
+
+##User Functions: 
+* Login Page;
+* Register
+* Recover password
+* Login
+* Logout
+* Remember me
+
+##Home Page;
+* Update user info
+* Get a summary
+* Get recommendations
+* Find restaurant nearby
+
+##Food Page;
+* Search for food
+* Add food
+* Create food 'manually'
+* Add food by picture
+* Delete food
+* Scan a barcode
+
+##Exercise Page;
+* Search for an exercise
+* Add exercise
+* Create exercise
+* Delete exercise
+
+
+### User Stories & Use Case
 <table>
   <tr>
     <th>Story ID</th>
