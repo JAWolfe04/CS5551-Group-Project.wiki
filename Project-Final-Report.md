@@ -1,3 +1,36 @@
+## Motivation 
+With about 2/3 of Americans being overweight or obese, obesity is a major health concern in the US.1 Obesity leads to many other health complications that account for most deaths in the US.1 A good diet is the basis of a healthy life and weight reduction.2 Maintaining a good diet can be difficult and tracking the nutritional data of the foods consumed can be a large task. 
+ 
+## Significance of Project 
+This application simplifies the process of tracking your consumed foods by keeping the data of the calories consumed through a mobile device or web browser. Users will be able to use voice recognition technology to input the information about the consumed foods. The application then retrieves the nutritional information of those foods and stores it in a cloud server. 
+ 
+## Scope of Project 
+·   	The project will utilize existing food databases to interpret the input meals 
+·   	The project will utilize a voice recognition API to interpret input 
+·   	Data will be stored to each individual account on a cloud database 
+·   	Personal identifying information will not be collected 
+·   	Users will not be able to access another user’s information 
+·   	Each user will have a unique account 
+·   	Recommendations will not be provided 
+·   	The system will not support adding new food items 
+ 
+## Objectives of Project 
+Calorie control is not so much about restricting your diet as it is about considering your food options and keep up with your health meter. However here is a list of project objectives: 
+1- Watch your calorie consumption. 
+2- You are making better choices with this app. 
+3- Simply, it's a free app. 
+ 
+## Features 
+·   	Individual account to store nutritional data 
+·   	Input a food name and amount then retrieve its nutritional info 
+·   	Display amount of usage (daily/monthly/annul). 
+·   	Input information by voice (voice recognition) 
+·   	Display nutritional information of an account in an easy to understand graph 
+
+## Stretch Goals
+·   	Determine user BMI and caloric requirement
+
+
 # Detail Design of Features
 ## Wireframe
 ![Structure Diagram](https://github.com/JAWolfe04/CS5551-Group-Project/blob/master/Documentation/Interface%20Actions.png)
