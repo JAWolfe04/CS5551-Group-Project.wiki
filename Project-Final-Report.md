@@ -386,6 +386,8 @@ here is a list of used tech and platforms;
   </tr>
 </table>
 
+[Test Case Document](https://github.com/JAWolfe04/CS5551-Group-Project/blob/master/TestCases.ods)
+
 ## Performance Testing
 <table>
   <tr>
