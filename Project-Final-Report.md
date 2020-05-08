@@ -55,8 +55,7 @@ here is a list of used tech and platforms;
 ![Site Map](https://github.com/JAWolfe04/CS5551-Group-Project/blob/master/Documentation/LucidCharts/CS5551%20Project%20State%20Diagram.png)
 
 ## Class Diagram
-![Class Diagram](https://github.com/JAWolfe04/CS5551-Group-Project/blob/master/Documentation/classDiagram.pdf)
-
+![Class diagram](https://github.com/JAWolfe04/CS5551-Group-Project/blob/master/Documentation/ClassDiagram.JPG)
 
 ##User Functions: 
 * Login Page;
