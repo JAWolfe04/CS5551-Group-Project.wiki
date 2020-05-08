@@ -618,29 +618,29 @@ Our project is being managed using [github projects](https://github.com/JAWolfe0
 * Add Suggested Restaurants.
 * Add Food recognition.
 
-##Conclusions
+## Conclusions
 The application is almost ready, 98% of the plan is done but it needs final touch such as extracting the application as .apk or .ipa extensions and launching it on app stores. Also, it needs a host to upload the project on the server in order to browse it via PC browser.
 
-##References
+## References
 1.  Hurt RT, Kulisek C, Buchanan LA, McClave SA. The obesity epidemic: challenges, health initiatives, and implications for gastroenterologists. Gastroenterol Hepatol (N Y). 2010;6(12):780–792. 
 2.  Strychar I. Diet in the management of weight loss. CMAJ. 2006;174(1):56–63. doi:10.1503/cmaj.045037 
 
 
-##Used APIs
+## Used APIs
 Food Database API: https://developer.edamam.com/food-database-api 
 
 
-##Github
+## Github
 https://github.com/JAWolfe04/CS5551-Group-Project
-##Github Wiki
+## Github Wiki
 https://github.com/JAWolfe04/CS5551-Group-Project/wiki
-##Proposal & Plan Report 
+## Proposal & Plan Report 
 https://github.com/JAWolfe04/CS5551-Group-Project/blob/master/Documentation/ASE%20-%20Project%20Proposal.docx
-##Iteration 1 Report
+## Iteration 1 Report
 https://docs.google.com/document/d/14yDBMsxUxv15iAzryIxjxfX5DgJQHZorXQJZgu5DOjc/edit?usp=sharing
-##Iteration 2 Report
+## Iteration 2 Report
 https://docs.google.com/document/d/1-UAkeV0U-K2epvHMWvbDzq-T8C94Cs6AYqFaT3fWGvc/view
-##Iteration 3 Report
+## Iteration 3 Report
 https://docs.google.com/document/d/1-uj6aKaq9dsOS2bx5jM7D0amj8hl9R9owSbXno8KZJk/view
 
 
