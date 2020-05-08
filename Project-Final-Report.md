@@ -51,7 +51,7 @@ here is a list of used tech and platforms;
 ## Wireframe
 ![Structure Diagram](https://github.com/JAWolfe04/CS5551-Group-Project/blob/master/Documentation/Interface%20Actions.png)
 
-## Site Map
+## State Diagram
 ![Site Map](https://github.com/JAWolfe04/CS5551-Group-Project/blob/master/Documentation/LucidCharts/CS5551%20Project%20State%20Diagram.png)
 
 ## Class Diagram
