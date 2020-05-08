@@ -632,14 +632,15 @@ Food Database API: https://developer.edamam.com/food-database-api
 
 ##Github:
 https://github.com/JAWolfe04/CS5551-Group-Project
-Github Wiki: 
+##Github Wiki: 
 https://github.com/JAWolfe04/CS5551-Group-Project/wiki
-Proposal & Plan Report https://github.com/JAWolfe04/CS5551-Group-Project/blob/master/Documentation/ASE%20-%20Project%20Proposal.docx
-Iteration 1 Report
+##Proposal & Plan Report 
+https://github.com/JAWolfe04/CS5551-Group-Project/blob/master/Documentation/ASE%20-%20Project%20Proposal.docx
+##Iteration 1 Report
 https://docs.google.com/document/d/14yDBMsxUxv15iAzryIxjxfX5DgJQHZorXQJZgu5DOjc/edit?usp=sharing
-Iteration 2 Report
+##Iteration 2 Report
 https://docs.google.com/document/d/1-UAkeV0U-K2epvHMWvbDzq-T8C94Cs6AYqFaT3fWGvc/view
-Iteration 3 Report
+##Iteration 3 Report
 https://docs.google.com/document/d/1-uj6aKaq9dsOS2bx5jM7D0amj8hl9R9owSbXno8KZJk/view
 
 
