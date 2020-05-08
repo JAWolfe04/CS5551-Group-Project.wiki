@@ -29,9 +29,25 @@ Calorie control is not so much about restricting your diet as it is about consid
 
 ## Stretch Goals
 ·   	Determine user BMI and caloric requirement
+·   	Compare recommended daily allowance for the individual to their consumption 
+·   	Provide support for pediatric accounts 
+·   	Ability to add custom food information 
+
+## Target Audience
+NutriApp is usable for all genders, all ages and every nationality users and supports only English language. Also it’s Hybrid app (web app + phone app).
+
+## Implementation
+here is a list of used tech and platforms;
+* MySQL.
+* ExpressJS.
+* Angular 8.
+* NodeJS.
+* Ionic.
+* WebStorm.
+* Adobe Photoshop
 
 
-# Detail Design of Features
+### Detail Design of Features
 ## Wireframe
 ![Structure Diagram](https://github.com/JAWolfe04/CS5551-Group-Project/blob/master/Documentation/Interface%20Actions.png)
 
